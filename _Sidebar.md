@@ -1,3 +1,0 @@
-* aerewr
-* aeroaher'
-* aweraer
