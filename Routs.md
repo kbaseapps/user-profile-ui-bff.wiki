@@ -10,3 +10,8 @@ Each routing section shall have following sections:
   - https://en.wikipedia.org/wikiData_wrangling
 - Response
   - shape of response
+
+## Next -> 
+- [User Profile Data](https://github.com/kbaseIncubator/ui-backend-for-frontend/wiki/User-Profile-Data)
+- [Org list](https://github.com/kbaseIncubator/ui-backend-for-frontend/wiki/Org-List)
+- [Narratives](https://github.com/kbaseIncubator/ui-backend-for-frontend/wiki/narrative-list)
