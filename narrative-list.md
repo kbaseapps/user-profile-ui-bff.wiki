@@ -1,3 +1,4 @@
+# route('/narrative_list/<param_type>', methods=['GET'])
 ## get_narrative_list_route(param_type)
 
 ### Synopsis:
