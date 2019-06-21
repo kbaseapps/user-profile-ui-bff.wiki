@@ -9,3 +9,5 @@ Clone the repo on your local machine and install dependency.
 Go to the project root folder and run
 
 `$ sh scripts/start_docker_server.sh`
+
+## Next -> [Routs](https://github.com/kbaseIncubator/ui-backend-for-frontend/wiki/Routs)
